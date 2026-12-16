@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+<defs>
+<linearGradient id="helm" x1=".25" y1=".1" x2=".8" y2=".9"><stop stop-color="#fff"/><stop offset=".46" stop-color="#dceaff"/><stop offset=".49" stop-color="#adbbfc"/><stop offset="1" stop-color="#5b55a6"/></linearGradient>
+<linearGradient id="glass" x2=".22" y2="1"><stop stop-color="#0f134e"/><stop offset=".55" stop-color="#006dce"/><stop offset="1" stop-color="#4befff"/></linearGradient>
+</defs>
+<path fill="#293479" d="M0 80V71L22 58H54L80 70V80Z"/>
+<path fill="#eb3856" d="M0 80V71L20 60 28 80ZM50 80 65 64 80 71V80Z"/>
+<path fill="url(#helm)" d="M3 44Q3 3 39 3T74 40L70 57 52 72 26 68 9 54Z"/>
+<path fill="#df153f" d="M29 5Q35 3 44 4L51 22H41Z"/>
+<path fill="#27204c" d="M16 33Q18 22 38 21L60 20Q73 20 75 33L73 44 57 54 28 52 16 45Z"/>
+<path fill="url(#glass)" d="M21 34Q22 26 38 25L63 24Q75 25 71 41L58 48 33 47 22 42Z"/>
+<path fill="#62f9ff" d="M23 32Q31 26 55 26L30 31 25 40Z"/>
+<path fill="#a2fcff" opacity=".65" d="M46 25H54L38 46H31ZM57 25H60L45 46H42Z"/>
+<path fill="#e6f9ff" d="M24 49 48 54 61 51 62 62 53 68 39 65Z"/>
+<path fill="#e73154" d="M33 55 45 58 53 68 40 65Z"/>
+<path fill="#201655" d="M46 56 57 55 59 58 50 60Z"/>
+<circle cx="12" cy="41" r="12" fill="#31356b"/><circle cx="12" cy="41" r="9" fill="#879cfc"/><circle cx="12" cy="41" r="6" fill="#30326f"/><circle cx="12" cy="41" r="3" fill="#39f9ff"/>
+</svg>

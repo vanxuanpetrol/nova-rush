@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-84 -12 827 130">
+<defs>
+<linearGradient id="ice" x2="0" y2="1"><stop stop-color="white"/><stop offset=".44" stop-color="#edffff"/><stop offset=".48" stop-color="#86e9ff"/><stop offset="1" stop-color="#29bfff"/></linearGradient>
+<linearGradient id="fire" x2="0" y2="1"><stop stop-color="#ffc2e7"/><stop offset=".44" stop-color="#ff58a6"/><stop offset=".48" stop-color="#ff2681"/><stop offset="1" stop-color="#f20160"/></linearGradient>
+<g id="word" fill-rule="evenodd">
+<path d="M0 94V0H25L50 44V0H74V94H50L24 49V94ZM81 17L98 0H145L158 14V77L141 94H95L81 80ZM108 25V70H131V25ZM159 0H187L201 62L215 0H243L216 94H185ZM225 94L254 0H290L319 94H290L286 77H257L252 94ZM263 56H280L272 22Z"/>
+<path d="M337 94V0H402L415 13V49L400 63L418 94H386L372 65H364V94ZM364 23V43H388V23ZM422 0H450V69H470V0H498V77L481 94H436L422 80ZM505 94V70H552V58H519L505 44V17L522 0H579V24H532V36H565L579 50V78L563 94ZM586 0H613V35H636V0H663V94H636V60H613V94H586Z"/>
+</g>
+<clipPath id="pink"><rect x="330" y="-5" width="347" height="110"/></clipPath>
+</defs>
+<g transform="translate(6 1) skewX(-12)" stroke-linejoin="round">
+<g fill="#161039" stroke="#110629" stroke-width="11"><use href="#word" y="8"/><use href="#word"/></g>
+<use href="#word" y="6" fill="#3266bc" stroke="#2a377e" stroke-width="3"/><use href="#word" y="6" fill="#a21362" stroke="#79135d" stroke-width="3" clip-path="url(#pink)"/>
+<use href="#word" fill="url(#ice)" stroke="white" stroke-width="2"/><use href="#word" fill="url(#fire)" stroke="#ffb7da" stroke-width="2" clip-path="url(#pink)"/>
+<path fill="#6ae9ff" d="M-11 42H-65L-11 52ZM-11 60H-52L-11 70ZM-11 78H-39L-11 88Z"/>
+<path fill="#ff3c92" d="M674 6H728L674 16ZM674 24H715L674 34ZM674 42H702L674 52Z"/>
+</g></svg>

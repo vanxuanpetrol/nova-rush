@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Nova Rush · Phi đội ngân hà</title>
+<meta name="theme-color" content="#090720">
+<link rel="icon" href="pilot.svg">
+<link rel="preload" as="image" href="cosmos.webp">
+<link rel="preload" as="image" href="falcon.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky"></canvas>
+<canvas id="play" aria-label="Vùng bay"></canvas>
+<svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="gem" viewBox="0 0 32 32"><path fill="#57fff9" d="M2 12 9 4H23L30 12 16 29Z"/><path fill="#13b7ff" d="M2 12H30L16 29Z"/><path fill="#6cfaff" d="M10 12 16 29 22 12Z"/><path fill="#1474e4" d="M22 12 30 12 16 29Z"/><path fill="#eaffff" d="M10 12 16 4 22 12Z"/><path fill="#16c5ec" d="M9 4H16L10 12Z"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M3 9H7L13 4V20L7 15H3ZM16 8Q20 12 16 16M19 5Q26 12 19 19"/></symbol>
+<symbol id="mute" viewBox="0 0 24 24"><path d="M3 9H7L13 4V20L7 15H3ZM17 10L22 15M22 10L17 15"/></symbol>
+<symbol id="edit" viewBox="0 0 24 24"><path d="M4 16 16 4Q17 3 18 4L21 7 8 20 3 21Z M14 6 19 11"/></symbol>
+<symbol id="inf" viewBox="0 0 30 24"><path stroke-width="3.2" d="M15 12C8 -1 2 6 2 12S8 25 15 12 28 6 28 12 22 25 15 12Z"/></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M2 8 12 1 22 8V13L12 6 2 13ZM2 17 12 10 22 17V22L12 15 2 22Z"/></symbol>
+<symbol id="cup" viewBox="0 0 24 24"><path d="M6 3H18V8C18 17 6 17 6 8ZM6 5H2Q2 12 8 12M18 5H22Q22 12 16 12M12 15V20M7 21H17"/></symbol>
+<symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9A3 3 0 1 1 14 11Q12 12 12 14M12 17V17.3"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" stroke-linecap="butt" d="M8 4V20M16 4V20"/></symbol>
+<symbol id="bolt" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M13 1 3 14H10L8 23 21 9H14L16 1Z"/></symbol>
+<symbol id="map" viewBox="0 0 24 24"><path d="M2 5 9 2 16 5 22 2V19L16 22 9 19 2 22ZM9 2V19M16 5V22"/></symbol><symbol id="pad" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7A4 4 0 0 1 16 7V10M12 14V17"/></symbol></defs>
+</svg>
+<main id="home">
+<header>
+<button id="profile" aria-label="Đổi tên phi công"><span class="avatar"><img src="pilot.svg" alt=""></span><span class="profileText"><span><span id="nick">Phi công</span><svg class="tiny"><use href="#edit"/></svg></span><small hidden id="record"></small></span></button>
+<div class="right"><span class="wallet"><svg><use href="#gem"/></svg><b id="gems">0</b></span><button class="square" id="audio" aria-label="Âm thanh"><svg><use href="#sound"/></svg></button></div>
+</header>
+<h1 aria-label="Nova Rush"><img src="nova.svg" alt="Nova Rush" draggable="false"><small>PHI ĐỘI NGÂN HÀ</small></h1>
+<nav>
+<button class="primary" id="start"><i></i><svg viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M4 2Q4 1 6 2L22 11Q24 12 22 13L6 22Q4 23 4 21Z"/></svg>BẮT ĐẦU<i></i></button>
+<div class="modes"><button id="endless"><svg><use href="#inf"/></svg>Vô tận</button><button id="shop"><svg><use href="#up"/></svg>Nâng cấp</button></div>
+</nav>
+<footer><button id="mapbtn"><svg><use href="#map"/></svg>Bản đồ</button><i></i><button id="ranks"><svg><use href="#cup"/></svg>Bảng điểm</button><i></i><button id="guide"><svg><use href="#help"/></svg>Cách chơi</button></footer>
+</main>
+<div id="hud" hidden>
+<div class="top"><div class="stats"><div class="life-line"><svg viewBox="0 0 24 24"><path fill="#31e8ff" stroke="none" d="M12 1 22 5V12Q21 18 12 23 3 18 2 12V5ZM12 5V19Q18 15 18 12V8Z"/></svg><span id="life"></span></div><div class="track"><div id="health"></div></div></div><div class="points"><b id="pts">0</b><small id="meters"></small></div><button id="stop" class="square" aria-label="Tạm dừng"><svg><use href="#pause"/></svg></button></div>
+<div id="location"><span id="area"></span><div class="advance"><div id="progress"></div></div></div>
+<div id="bossbar" hidden><span id="bossnum"></span><div class="track"><div id="bosslife"></div></div></div>
+<div id="notice"></div><div id="chain" hidden></div>
+<div class="bar"><div id="power"></div><button id="burst"><svg><use href="#bolt"/></svg><span id="charge"></span></button></div>
+</div>
+<dialog id="panel" aria-labelledby="heading"><button id="close" aria-label="Đóng">×</button><h2 id="heading"></h2><section id="body"></section></dialog>
+<script src="art.js"></script><script src="worlds.js"></script><script src="game.js"></script>
+</body></html>
